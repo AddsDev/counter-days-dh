@@ -1,10 +1,7 @@
-# Contador Retro 80s
+# Contador
 
-Página web **100% frontend** (sin backend, sin build) con un contador en
-tiempo real: AÑOS / HORAS / MINUTOS / SEGUNDOS transcurridos desde una fecha
-guardada en un JSON estático. Diseño pixelado synthwave (estilo 8-bit / ochentero).
-
-Pensado para desplegarse gratis en **GitHub Pages**.
+Calcula los años completos de calendario transcurridos y el residuo en horas/minutos/segundos desde el
+último aniversario, y lo refresca cada segundo.
 
 ## Archivos
 - `index.html` — la página web y el contador.
@@ -17,7 +14,7 @@ Edita `data.json`:
 ```json
 {
   "start_date": "2026-07-22",
-  "label": "Tiempo transcurrido desde que Dayana dijo que apareceria",
+  "label": "Tiempo transcurrido desde que Dayana dijo que aparcería",
   "created_at": "2026-07-22T00:00:00-05:00"
 }
 ```
@@ -43,8 +40,3 @@ Luego abre: http://localhost:8000
 4. Espera unos minutos y entra a `https://<usuario>.github.io/<repo>/`.
 
 No requiere ningún paso de compilación: los archivos se sirven tal cual.
-
-## Cómo funciona
-El JS lee `data.json`, parsea `start_date`, calcula los años completos de
-calendario transcurridos y el residuo en horas/minutos/segundos desde el
-último aniversario, y lo refresca cada segundo.
