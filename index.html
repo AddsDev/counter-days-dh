@@ -233,10 +233,12 @@
         return res.json();
       })
       .then(data => {
-        const start = new Date(data.start_date + 'T00:00:00');
+        const startStr = data.start_datetime || (data.start_date + 'T00:00:00');
+        const start = new Date(startStr);
         if (data.label) $('label').textContent = data.label;
         $('savedDate').textContent = start.toLocaleDateString('es-ES', {
-          year: 'numeric', month: 'long', day: 'numeric'
+          year: 'numeric', month: 'long', day: 'numeric',
+          hour: '2-digit', minute: '2-digit'
         });
         updateCount(start);
         setInterval(() => updateCount(start), 1000);
